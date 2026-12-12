@@ -1,5 +1,5 @@
 ### Hi there 👋
- - I’m currently working on a diary study for nonprofits...☺️☺️☺️☺️
+ - I’m on the job market...☺️☺️☺️☺️
 <!--
 **temydayo/temydayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
